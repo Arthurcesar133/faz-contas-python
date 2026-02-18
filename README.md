@@ -1,2 +1,5 @@
-# faz-contas-python
-Programa em Python para organizar seus ganhos mensais, guarda uma porcentagem dos ganhos para reserva e faz investimentos com porcentagens de sua escolha ou escolha do sistema.
+# Faz-Contas 💰
+
+Programa em Python para ajudar a organizar ganhos mensais, definir quanto guardar e como dividir investimentos.
+Python program to help organize monthly income, define savings percentage, and split investments into categories.
+
